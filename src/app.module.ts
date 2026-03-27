@@ -42,6 +42,7 @@ import { PrivacyModule } from './privacy/privacy.module';
 import { SpamDetectionModule } from './spam-detection/spam-detection.module';
 import { LeaderboardModule } from './leaderboard/leaderboard.module';
 import { PinnedMessagesModule } from './pinned-messages/pinned-messages.module';
+import { ActivityFeedModule } from './activity-feed/activity-feed.module';
 
 @Module({
   imports: [
@@ -88,6 +89,7 @@ import { PinnedMessagesModule } from './pinned-messages/pinned-messages.module';
     SpamDetectionModule,
     LeaderboardModule,
     PinnedMessagesModule,
+    ActivityFeedModule,
     ScheduledJobsModule,
     InChatTransfersModule,
     WebhooksModule,
